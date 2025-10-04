@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damascan Calendar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            color: #b8b8b8;
+            font-family: 'Futura', 'Trebuchet MS', Arial, sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .calendar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .calendar-row {
+            display: grid;
+            grid-template-columns: 180px 1fr 150px 100px;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #333;
+            align-items: start;
+        }
+
+        .calendar-row:last-child {
+            border-bottom: none;
+        }
+
+        .date-column {
+            text-align: left;
+        }
+
+        .day-of-week {
+            font-size: 0.95em;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .date {
+            font-size: 0.95em;
+            margin-bottom: 2px;
+        }
+
+        .time {
+            font-size: 0.95em;
+        }
+
+        .event-column {
+            text-align: left;
+        }
+
+        .venue-name {
+            margin-bottom: 4px;
+        }
+
+        .event-name {
+            font-size: 0.95em;
+        }
+
+        .event-name.underline {
+            text-decoration: underline;
+        }
+
+        .location-column {
+            text-align: left;
+            font-size: 0.95em;
+        }
+
+        .details-column {
+            text-align: right;
+        }
+
+        .details-link {
+            color: #b8b8b8;
+            text-decoration: none;
+            font-size: 0.95em;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .details-link:hover {
+            color: #ffffff;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 768px) {
+            .calendar-row {
+                grid-template-columns: 1fr;
+                gap: 10px;
+                padding: 15px 0;
+            }
+
+            .date-column,
+            .event-column,
+            .location-column,
+            .details-column {
+                text-align: left;
+            }
+
+            .details-column {
+                margin-top: 5px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 15px;
+            }
+
+            .calendar-row {
+                padding: 12px 0;
+            }
+
+            .day-of-week,
+            .date,
+            .time,
+            .event-name,
+            .location-column,
+            .details-link {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="calendar-container">
+        <!-- Event 1: From the Heavens Single Release -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">SAT</div>
+                <div class="date">9/20/25</div>
+                <div class="time">10 pm</div>
+            </div>
+            <div class="event-column">
+                <div class="venue-name">The 13th Floor</div>
+                <div class="event-name">"From the Heavens" Single Release</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column">
+                <a href="https://do512.com/events/2025/9/20/from-the-heavens-a-night-of-ethereal-dream-pop-cosmic-electronica-and-alternative-rock-tickets" target="_blank" class="details-link">DETAILS</a>
+            </div>
+        </div>
+
+        <!-- Event 2: Hurriyah Festival -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">SAT</div>
+                <div class="date">6/7/25</div>
+                <div class="time">6 pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">Come and Take It Live</div>
+                <div class="event-name underline">HURRIYAH FESTIVAL 2025</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column">
+                <a href="https://do512.com/events/2025/6/7/hurriyah-festival-tickets" target="_blank" class="details-link">DETAILS</a>
+            </div>
+        </div>
+
+        <!-- Event 3: Swan Dive -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">FRI</div>
+                <div class="date">5/9/25</div>
+                <div class="time">10 pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">Swan Dive</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 4: Sahara Lounge -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">SUN</div>
+                <div class="date">2/9/25</div>
+                <div class="time">8:30 pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">Sahara Lounge</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 5: dadalab ($3 Shows) -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">SAT</div>
+                <div class="date">12/14/24</div>
+                <div class="time">12 am</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">dadalab ($3 Shows)</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column">
+                <a href="https://do512.com/events/2024/12/14/lovehub-atx-at-dadalab-tickets" target="_blank" class="details-link">DETAILS</a>
+            </div>
+        </div>
+
+        <!-- Event 6: dadalab -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">FRI</div>
+                <div class="date">11/15/24</div>
+                <div class="time">7:30pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name underline">dadalab</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 7: Hotel Vegas -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">SUN</div>
+                <div class="date">11/10/24</div>
+                <div class="time">9pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">Hotel Vegas</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 8: BATCH -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">SUN</div>
+                <div class="date">10/13/24</div>
+                <div class="time">12pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">BATCH</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 9: dadalab -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">FRI</div>
+                <div class="date">8/16/24</div>
+                <div class="time">7:30pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name underline">dadalab</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 10: Gnar Bar (EDFEMME Fest) -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">MON</div>
+                <div class="date">5/29/23</div>
+                <div class="time">10pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">Gnar Bar (EDFEMME Fest)</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+
+        <!-- Event 11: Carousel Lounge -->
+        <div class="calendar-row">
+            <div class="date-column">
+                <div class="day-of-week">THU</div>
+                <div class="date">7/13/22</div>
+                <div class="time">8:30 pm</div>
+            </div>
+            <div class="event-column">
+                <div class="event-name">Carousel Lounge</div>
+            </div>
+            <div class="location-column">Austin, TX</div>
+            <div class="details-column"></div>
+        </div>
+    </div>
+</body>
+</html>
